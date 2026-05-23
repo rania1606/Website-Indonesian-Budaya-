@@ -1,0 +1,111 @@
+
+    :root {
+        --lavender: #9575cd;
+        --white-lilac: #f3e5f5;
+        --dark-text: #2d3436;
+    }
+
+    body {
+        font-family: 'Poppins', sans-serif;
+        color: var(dark-text);
+    }
+
+    
+    .navbar {
+        padding: 20px 0;
+        background: linear-gradient(to bottom, rgba(0,0,0,0.7) 0%, transparent 100%);
+    }
+
+    .btn-lavender {
+        background-color: var(--lavender);
+        color: white !important;
+        border-radius: 50px;
+    }
+
+    
+    .hero-section {
+        height: 100vh;
+        background: linear-gradient(rgba(0,0,0,0.4), rgba(0,0,0,0.4)), 
+                    url('prambanan.jpg');
+        background-size: cover;
+        background-position: center;
+    }
+
+    .bg-lilac {
+        background-color: var(--white-lilac);
+    }
+
+    
+    .card-budaya {
+        position: relative;
+        border-radius: 12px;
+        aspect-ratio: 4/5;
+    }
+
+    .img-wrapper {
+        width: 100%;
+        height: 100%;
+        position: relative;
+    }
+
+    .card-budaya img {
+        width: 100%;
+        height: 100%;
+        object-fit: cover;
+    }
+
+
+    .overlay-title {
+        position: absolute;
+        bottom: 0;
+        left: 0;
+        right: 0;
+        padding: 30px 20px;
+        background: linear-gradient(transparent, rgba(0,0,0,0.8));
+        color: white;
+    }
+
+    .overlay-title h5 {
+        margin: 0;
+        font-weight: 600;
+        letter-spacing: 1px;
+    }
+
+    .tracking-widest {
+        letter-spacing: 2px;
+        font-size: 0.75rem;
+    }
+    
+    .pustaka-section {
+        background-color: #1a1a1a;
+        color: white;
+    }
+
+    
+    .card-img-box {
+        width: 100%;
+        aspect-ratio: 1 / 1; 
+        border-radius: 4px;
+    }
+
+    .card-img-box img {
+        width: 100%;
+        height: 100%;
+        object-fit: cover;
+    }
+
+    
+    .category-label {
+        font-size: 0.8rem;
+        font-weight: 700;
+        text-transform: uppercase;
+        letter-spacing: 0.5px;
+    }
+
+    
+    .card-title-text {
+        font-size: 1.1rem;
+        font-weight: 600;
+        line-height: 1.4;
+        color: white;
+    }
